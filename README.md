@@ -1,104 +1,35 @@
-<div align="left">
+# Hi, I’m Ataul Islam 👋
 
-<sub>Open to learning & collaborating</sub>
+**B.Sc. Physics student at Presidency University, Kolkata (2026–2030).**
 
-# Hey, I'm<br>**Ataul Islam** 👋
+## 🔭 Research
 
-I am an undergrad interested in Scientific Computing and Programming. Apart from Computers, I love the world of Geology and Astrophysics, analysing datasets and utilising them for my research.
+**Analytical Study of the Martian Atmosphere**
+*Selected for poster presentation at the 8th Indian Planetary Science Conference (IPSC), PRL Ahmedabad, 27–30 January 2027.*
 
-![Status](https://img.shields.io/badge/Status-Currently%20Learning-1D9E75?style=flat-square&labelColor=0a0a0a)
-![Open to](https://img.shields.io/badge/Open%20to-Collaborations-534AB7?style=flat-square&labelColor=0a0a0a)
+- Studied how Solar Energetic Particles (SEPs) and Galactic Cosmic Rays (GCRs) enter the Martian atmosphere, starting from the Bethe–Bloch equation.
+- Calculated penetration depths using CSDA ranges from the NIST PSTAR database.
+- Assumed direct particle entry only, with no nuclear cascades.
 
-</div>
+## 🛠️ Skills
 
----
+- **Programming:** Python (NumPy, Matplotlib, Pandas)
+- **Tools:** LaTeX, Jupyter Notebook, VS Code
 
-### 01 — Languages & Frameworks
+## 🤝 Positions and Memberships
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=python" width="40"/><br/>
-      <sub><b>Python</b></sub><br/>
-      <sub>Scripting · data</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=java" width="40"/><br/>
-      <sub><b>Java</b></sub><br/>
-      <sub>OOP · backend</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=html" width="40"/><br/>
-      <sub><b>HTML</b></sub><br/>
-      <sub>Markup · structure</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=css" width="40"/><br/>
-      <sub><b>CSS</b></sub><br/>
-      <sub>Styling · layout</sub>
-    </td>
-        <td align="center" width="120">
-      <img src="[https://github.com/tandpfun/skill-icons/blob/main/icons/PyCharm-Dark.svg]" width="40"/><br/>
-      <sub><b>PyCharm</b></sub><br/>
-      <sub>Styling · layout</sub>
-    </td>
-  </tr>
-</table>
+- **President**, Mechatronics and Research Society, Presidency University (September 2026 – present)
+- **Technical Team**, Physics Society, Presidency University (August 2026 – present)
+- **Member**, StarDust, the Astronomy Society of Presidency University (September 2026 – present)
 
----
+## 🎓 Education
 
-### 02 — Tools & Environment
+| Qualification | Institution | Years |
+|---|---|---|
+| B.Sc. Physics | Presidency University, Kolkata | 2026–2030 |
+| Higher Secondary (ISC) | Mary Immaculate School, Berhampore | 2024–2026 |
+| Secondary (ICSE) | Don Bosco School, Berhampore | Completed 2024 |
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=vscode" width="40"/><br/>
-      <sub><b>VS Code</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=git" width="40"/><br/>
-      <sub><b>Git</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=github" width="40"/><br/>
-      <sub><b>GitHub</b></sub>
-    </td>
-  </tr>
-</table>
+## 📫 Contact
 
----
-
-### 03 — Stats & Activity
-
-[Coming Soon....]
----
-
-### 04 — Connect with Me
-
-<table>
-  <tr>
-    <td align="center" width="100">
-      <a href="https://linkedin.com/in/aiataul">
-        <img src="https://skillicons.dev/icons?i=linkedin" width="40"/><br/>
-        <sub><b>LinkedIn</b></sub>
-      </a>
-    </td>
-    <td align="center" width="100">
-      <a href="https://instagram.com/_ataul.islam">
-        <img src="https://skillicons.dev/icons?i=instagram" width="40"/><br/>
-        <sub><b> Instagram </b></sub>
-      </a>
-    </td>
-    <td align="center" width="100">
-      <a href="mailto:mail.ataul.info@gmail.com">
-        <img src="https://skillicons.dev/icons?i=gmail" width="40"/><br/>
-        <sub><b>Email</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
-
-
----
-
-<sub>❤️ Every expert was once a beginner — keep shipping.</sub>
+[mail.ataul.info@gmail.com](mailto:mail.ataul.info@gmail.com)
